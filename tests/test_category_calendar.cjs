@@ -1,0 +1,12 @@
+const assert=require("node:assert/strict");
+const {monthCells,monthSummary,localDay}=require(process.argv[2]);
+const d=[{date:"2024-02-01",trades:3,wins:2,pl:20},{date:"2024-02-29",trades:2,wins:0,pl:-10},{date:"2024-03-01",trades:4,wins:4,pl:99}];
+const c=monthCells(2024,1,d);
+assert.equal(c.length,35);
+assert.equal(c[0],null);assert.equal(c[3].day,1);
+assert.equal(c.filter(Boolean).length,29);assert.equal(c[31].date,"2024-02-29");
+assert.deepEqual(monthSummary(c),{net:10,trades:5,wins:2,winRate:40,active:2,positive:1,negative:1,best:20,worst:-10,hasData:true});
+assert.equal(monthSummary(monthCells(2024,1,[])).winRate,null);
+assert.equal(monthSummary(monthCells(2024,1,[])).hasData,false);
+assert.equal(localDay(new Date(2024,1,29,23,59)),"2024-02-29");
+console.log("PASS category calendar leap year, weekday alignment, month boundary, actual totals, empty data, and local date.");

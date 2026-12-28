@@ -1,0 +1,22 @@
+2026-12-28 12:33:36,489 INFO alembic.runtime.plugins: setup plugin alembic.autogenerate.schemas
+2026-12-28 12:33:36,491 INFO alembic.runtime.plugins: setup plugin alembic.autogenerate.tables
+2026-12-28 12:33:36,492 INFO alembic.runtime.plugins: setup plugin alembic.autogenerate.types
+2026-12-28 12:33:36,495 INFO alembic.runtime.plugins: setup plugin alembic.autogenerate.constraints
+2026-12-28 12:33:36,496 INFO alembic.runtime.plugins: setup plugin alembic.autogenerate.defaults
+2026-12-28 12:33:36,498 INFO alembic.runtime.plugins: setup plugin alembic.autogenerate.comments
+2026-12-28 12:33:36,500 INFO alembic.runtime.plugins: setup plugin alembic.ext.checkconstraint_byname
+2026-12-28 12:33:38,067 INFO app.main: Starting FX-TRADING JOURNAL backend v7.0.8, database: C:\Users\SAAHO\Downloads\FX-Journal-code\FX-Journal-Hybrid-7.0.8-Code\test-data\sivaaho.db
+2026-12-28 12:33:38,070 INFO app.migrations_runner: Applying database migrations...
+2026-12-28 12:33:38,113 INFO alembic.runtime.migration: Context impl SQLiteImpl.
+2026-12-28 12:33:38,114 INFO alembic.runtime.migration: Will assume non-transactional DDL.
+2026-12-28 12:33:38,198 INFO alembic.runtime.migration: Running upgrade  -> 0001, initial schema
+2026-12-28 12:33:38,263 INFO alembic.runtime.migration: Running upgrade 0001 -> 0002, app settings
+2026-12-28 12:33:38,285 INFO alembic.runtime.migration: Running upgrade 0002 -> 0003, account details from MT5 + notifications table
+2026-12-28 12:33:38,330 INFO alembic.runtime.migration: Running upgrade 0003 -> 0004, funded account profiles, snapshots and payout history
+2026-12-28 12:33:38,395 INFO alembic.runtime.migration: Running upgrade 0004 -> 0005, Payout achievements, certificates and richer trade screenshots.
+2026-12-28 12:33:38,499 INFO alembic.runtime.migration: Running upgrade 0005 -> 0006, Trading psychology: post-trade reviews and daily check-ins.
+2026-12-28 12:33:38,550 INFO alembic.runtime.migration: Running upgrade 0006 -> 0007, Psychology depth: thought record fields on reviews, pre-session checks on check-ins.
+2026-12-28 12:33:38,597 INFO alembic.runtime.migration: Running upgrade 0007 -> 0008, Saved reports.
+2026-12-28 12:33:38,617 INFO alembic.runtime.migration: Running upgrade 0008 -> 0009, Hybrid MT5 providers: account identity, cloud link, sync state, cash events.
+2026-12-28 12:33:38,820 INFO alembic.runtime.migration: Running upgrade 0009 -> 0010, Add private professional journal records; no existing rows rewritten.
+2026-12-28 12:33:38,946 INFO app.backup: Created auto backup sivaaho_20261228_070338_933_auto.db

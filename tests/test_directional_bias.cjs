@@ -1,0 +1,10 @@
+const assert=require('node:assert/strict');
+const {directionalStats}=require(process.argv[2]);
+const rows=[{label:'Long (BUY)',trades:6,net:42,win_rate:66.67},{label:'Short (SELL)',trades:4,net:-5,win_rate:25}];
+const result=directionalStats(rows);
+assert.equal(result.total,10);assert.equal(result.long.share,60);assert.equal(result.short.share,40);assert.equal(result.bias,'Long-leaning');
+assert.equal(result.long.net,42);assert.equal(result.short.net,-5);assert.equal(result.long.winRate,66.67);
+assert.equal(directionalStats(null),null);assert.equal(directionalStats([]).bias,'No closed trades');assert.equal(directionalStats([]).long.share,null);
+assert.equal(directionalStats([rows[1]]).bias,'Short-leaning');assert.equal(directionalStats([rows[1]]).long.share,0);
+assert.equal(directionalStats([{...rows[0],trades:4},rows[1]]).bias,'Balanced');
+console.log('PASS: directional shares, P/L, win rate, unequal/equal, one side, no records, unavailable history.');

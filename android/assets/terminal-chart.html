@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://s3.tradingview.com; style-src 'unsafe-inline'; frame-src https://tradingview.com https://*.tradingview.com https://*.tradingview-widget.com; img-src data: https://*.tradingview.com; connect-src https://*.tradingview.com https://*.tradingview-widget.com; base-uri 'none'; object-src 'none';">
+<title>Trading Terminal · TradingView</title>
+<style>html,body{margin:0;width:100%;height:100%;overflow:hidden;font:13px system-ui,sans-serif;background:#131722;color:#d1d4dc}html.light,html.light body{background:#fff;color:#263248}.tradingview-widget-container{height:100%;width:100%;display:flex;flex-direction:column}.tradingview-widget-container__widget{height:calc(100% - 28px);width:100%;flex:1;min-height:0}.tradingview-widget-copyright{height:28px;text-align:center;display:flex;align-items:center;justify-content:center;font-size:11px;padding:0 8px;box-sizing:border-box}.tradingview-widget-copyright a{color:inherit;text-decoration:underline;text-underline-offset:2px}.message{position:absolute;inset:0 0 28px;display:grid;place-content:center;text-align:center;padding:28px;pointer-events:none;gap:10px}.message[hidden]{display:none}.message strong{font-size:17px}.message p{opacity:.75;margin:0;max-width:340px}</style>
+</head>
+<body>
+<div class="tradingview-widget-container" id="chart">
+  <div class="tradingview-widget-container__widget" id="widget"><div class="message" id="loading"><strong>Connecting to TradingView…</strong><p>Fetching the official chart. Internet access is required.</p></div></div>
+  <div class="tradingview-widget-copyright"><a href="https://www.tradingview.com/" rel="noopener noreferrer nofollow" target="_blank">Market data and chart by TradingView</a></div>
+</div>
+<script src="terminal-chart.js"></script>
+</body>
+</html>

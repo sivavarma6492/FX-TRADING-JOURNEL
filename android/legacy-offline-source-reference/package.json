@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "@sparticuz/chromium": "^158.0.1",
+    "papaparse": "^5.7.2",
+    "sql.js": "^1.17.0"
+  }
+}

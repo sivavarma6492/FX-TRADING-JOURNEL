@@ -1,0 +1,15 @@
+FX Trading Journal Hybrid 7.0 — Professional Trading OS
+
+1. Close the existing journal and save any work. Do not uninstall 6.7.1 or delete its data.
+2. Run FX-Journal-Desktop-Setup-7.0.8.exe. If prompted, allow setup to stop only the old journal service.
+3. Open the desktop/Start menu shortcut. Confirm Hybrid 7.0.8 at the top.
+4. Choose Appearance > Premium Glass to enable the new look. Your existing appearance stays selected until you change it.
+5. Under Account management > Funded Account, connect via the supported broker provider, then refresh and link your actual account. See PATCH-7.0.5.md.
+   Use Trading Accounts, Wallet, Funded Account > Rules & Firms, News, Strategy Playbook, Trade Review and Trading Calendar to access new modules.
+6. The installer retains %APPDATA%\FX-TRADING JOURNAL\data and makes a pre-upgrade SQLite backup. Separate backup recommended.
+7. MT5, TradeLocker and Match-Trader remain read-only journal connections. Live Charts uses TradingView; prices may be delayed by the data source. Risk monitoring warns only.
+8. External AI is optional; configure your own key and model and consent to each request. API usage may cost money.
+9. Click the headphones icon to load a Spotify share link. For market research, open AI Trading Assistant > Market Setup Engine with your real matching MT5 account connected. See PATCH-7.0.5.md.
+10. Appearance > Premium graph & icon motion controls the new motion layer. It respects your operating system's reduced-motion setting.
+
+10. In Appearance Studio enable Premium graph & icon motion, then select Cinematic HUD. The animated instrument colours adapt to your chosen theme. See PATCH-7.0.8.md.

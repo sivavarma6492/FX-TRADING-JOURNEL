@@ -1,0 +1,39 @@
+/* Opt-in/out premium motion, scoped to chart and metric content, not price simulation. */
+.premium-status-dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:currentColor;opacity:.45;flex-shrink:0}
+.premium-status-dot.is-live{opacity:1;background:#16c186;box-shadow:0 0 0 3px #16c18625}
+:root[data-premium-motion=true] .premium-status-dot.is-live{animation:premium-pulse 2.3s ease-out infinite}
+@keyframes premium-pulse{0%,100%{box-shadow:0 0 0 2px #16c18640}50%{box-shadow:0 0 0 6px #16c18610}}
+@keyframes premium-graph-in{from{opacity:.35;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
+@keyframes premium-spin{to{transform:rotate(360deg)}}
+.premium-spin{animation:premium-spin 1s linear infinite}
+:root[data-premium-motion=true] :is(.ref-chart,.ref-spark,.category-chart,.command-chart) .recharts-surface{animation:premium-graph-in .45s ease-out both}
+:root[data-premium-motion=true] :is(.ref-metric,.ref-panel,.metric-tile,.stat-card){transition:box-shadow .22s ease,border-color .22s ease,transform .22s ease}
+@media(hover:hover) and (pointer:fine){:root[data-premium-motion=true] :is(.ref-metric,.metric-tile,.stat-card):hover{transform:translateY(-2px);box-shadow:0 7px 18px color-mix(in srgb,rgb(var(--accent)) 15%,transparent)}:root[data-premium-motion=true] .ref-metric:hover .ref-icon{transform:scale(1.08)}}
+:root[data-premium-motion=true] .ref-icon{transition:transform .2s ease}
+:root[data-premium-motion=true] .ref-meter>div{transition:width .55s cubic-bezier(.22,.8,.36,1)}
+.market-scenario{padding:12px;border:1px solid var(--ref-border);border-radius:12px;background:var(--ref-surface)}
+.market-scenario.long{background:color-mix(in srgb,#35c78d 12%,var(--ref-panel));border-color:var(--ref-green)}
+.market-scenario.short{background:color-mix(in srgb,#e76d82 12%,var(--ref-panel));border-color:var(--ref-red)}
+.market-scenario p{font-size:.73rem;margin-top:6px;color:var(--ref-muted);line-height:1.4}
+.market-scenario strong{font-size:.9rem;color:var(--ref-ink)}
+.market-levels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin-top:10px}
+.market-levels div{border:1px solid var(--ref-border);border-radius:8px;padding:8px;background:var(--ref-panel);min-width:0}
+.market-levels dt{font-size:.65rem;color:var(--ref-muted)}.market-levels dd{font-size:.86rem;font-variant-numeric:tabular-nums;font-weight:800;overflow-wrap:anywhere;margin-top:4px}
+.market-ai{border-top:1px solid var(--ref-border);padding-top:10px}
+.spotify-trigger{position:relative;color:#0f9f60!important;flex:none}
+.spotify-connected-dot{position:absolute;right:4px;top:4px;background:#18c77c;border:1px solid white;width:8px;height:8px;border-radius:50%}
+.spotify-dock{position:fixed;z-index:1000;top:78px;right:23px;width:min(410px,calc(100vw - 24px));max-height:calc(100vh - 90px);overflow:auto;border-radius:18px;padding:16px;background:var(--lg-popup,#fff);color:var(--lg-txt,#212033);border:1px solid var(--lg-rim,#cfd5d5);box-shadow:0 16px 48px #11182a44;backdrop-filter:blur(20px);display:grid;gap:12px}
+.spotify-dock[hidden]{display:none!important}
+.spotify-dock-head{display:flex;align-items:center;gap:10px}
+.spotify-emblem{display:grid;place-items:center;width:43px;height:43px;border-radius:13px;background:#1ed760;color:#07391a}
+.spotify-dock h2{font-weight:850;font-size:1.12rem}.spotify-dock-head p,.spotify-note{font-size:.73rem;color:var(--lg-muted,#56615b);line-height:1.45}
+.spotify-icon{padding:7px;border-radius:9px;color:inherit}.spotify-icon:hover{background:#8692a721}
+.spotify-form{display:grid;gap:8px}.spotify-form label{font-size:.78rem;font-weight:700}
+.spotify-form input,.spotify-copy-link{display:block;width:100%;min-width:0;max-width:100%;margin-top:5px;padding:10px;border:1px solid var(--lg-rim,#cfd5d5);border-radius:10px;background:var(--lg-surface,#f4f7f5);color:var(--lg-txt,#212033);font-size:.78rem}
+.spotify-primary,.spotify-secondary{display:inline-flex;align-items:center;justify-content:center;gap:6px;border-radius:10px;padding:9px 12px;font-size:.8rem;font-weight:700}
+.spotify-primary{background:#1ed760;color:#12351c}.spotify-secondary{border:1px solid var(--lg-rim,#cfd5d5);color:inherit}
+.spotify-player{border:0;border-radius:12px;max-width:100%;background:#121212}
+.spotify-actions{display:flex;gap:7px;flex-wrap:wrap}.spotify-error{color:#dc4e63;font-size:.76rem}
+@media(max-width:640px){.spotify-dock{right:12px;top:64px;max-height:calc(100dvh - 80px)}.spotify-trigger{padding:6px!important}}
+@media(prefers-reduced-motion:reduce){:root[data-premium-motion=true] :is(.ref-metric,.ref-panel,.metric-tile,.stat-card,.ref-icon,.ref-meter>div,.recharts-surface,.premium-status-dot.is-live){animation:none!important;transition:none!important;transform:none!important}.premium-spin{animation:none!important}}
+:root[data-premium-motion=false] .premium-spin{animation:none}

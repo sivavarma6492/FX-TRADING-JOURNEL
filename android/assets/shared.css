@@ -1,0 +1,4 @@
+#pcbar{display:flex;align-items:center;justify-content:space-between;gap:6px;height:34px;background:#172344;color:#abebde;font:600 0.75rem system-ui;padding:0 12px}
+#pcbar button{padding:6px 2px}#pcbar.lost{background:#8e283d;color:white}
+body #root{height:calc(100% - 34px);min-height:0}
+@media(max-width:700px){.app-main{overflow-x:auto;overflow-wrap:anywhere}.app-main input,.app-main textarea,.app-main select{max-width:100%}.app-main .flex-wrap>*{max-width:100%}.app-main table{overflow-wrap:normal}.app-main .page-enter{min-width:0}.app-main .overflow-x-auto{max-width:100%}.mobile-nav span{max-width:100%}}
